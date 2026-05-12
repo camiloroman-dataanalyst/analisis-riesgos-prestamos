@@ -1,0 +1,11 @@
+variable,importancia
+RevolvingUtilizationOfUnsecuredLines,0.2443358729332355
+DebtRatio,0.14089129361840103
+MonthlyIncome,0.13105535979182106
+age,0.12192888345860241
+NumberOfOpenCreditLinesAndLoans,0.08670747518966204
+NumberOfTime30-59DaysPastDueNotWorse,0.08392173856082345
+NumberOfTimes90DaysLate,0.0762936887342234
+NumberOfTime60-89DaysPastDueNotWorse,0.039281671014892786
+NumberOfDependents,0.0392401384748351
+NumberRealEstateLoansOrLines,0.03634387822350313

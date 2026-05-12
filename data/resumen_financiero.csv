@@ -1,0 +1,9 @@
+metrica,valor
+Total clientes evaluados,2907.0
+Morosos reales,1453.0
+Morosos detectados por modelo,1079.0
+Morosos no detectados,374.0
+Perdida sin modelo USD,13077000.0
+Perdida con modelo USD,3366000.0
+Ahorro USD,9711000.0
+Reduccion perdidas pct,74.26015141087406
